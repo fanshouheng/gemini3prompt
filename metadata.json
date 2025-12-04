@@ -1,0 +1,5 @@
+{
+  "name": "Gemini 3 提示词架构师",
+  "description": "基于 '思考伙伴' 方法论的专业工具，将简单的需求转化为高级的 Gemini 3 结构化提示词 (XML/Markdown)。",
+  "requestFramePermissions": []
+}
